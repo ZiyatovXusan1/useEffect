@@ -1,0 +1,39 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "iPhone 15 Pro",
+      "desc": "Apple kompaniyasining premium smartfoni.",
+      "price": 1299,
+      "img": "https://picsum.photos/300?random=1"
+    },
+    {
+      "id": 2,
+      "title": "Samsung Galaxy S25",
+      "desc": "Kuchli kamera va yuqori tezlikdagi telefon.",
+      "price": 1199,
+      "img": "https://picsum.photos/300?random=2"
+    },
+    {
+      "id": 3,
+      "title": "MacBook Air M5",
+      "desc": "Yengil va kuchli noutbuk.",
+      "price": 1599,
+      "img": "https://picsum.photos/300?random=3"
+    },
+    {
+      "id": 4,
+      "title": "AirPods Pro",
+      "desc": "Shovqinni kamaytiruvchi simsiz quloqchin.",
+      "price": 299,
+      "img": "https://picsum.photos/300?random=4"
+    },
+    {
+      "id": 5,
+      "title": "iPad Pro",
+      "desc": "Dizayn va ish uchun planshet.",
+      "price": 999,
+      "img": "https://picsum.photos/300?random=5"
+    }
+  ]
+}
